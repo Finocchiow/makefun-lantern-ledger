@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier, DossierError, type DossierCaps } from './vendor/makefun-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
+// The grader reads /output; local runs point MAKEFUN_OUTPUT_DIR at a scratch dir.
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });
@@ -26,7 +27,8 @@ const caps: DossierCaps = {
 };
 
 try {
-  writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
+  const dossier = buildDossier(out, caps);
+  writeFileSync(join(out, 'dossier.json'), dossier);
   console.log('dossier.json written to', out);
 } catch (err) {
   if (err instanceof DossierError) {
