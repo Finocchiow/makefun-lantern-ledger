@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Finocchiow/makefun-lantern-ledger/rank.svg)
 ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Finocchiow/makefun-lantern-ledger/reward.svg)
 
+Entered in [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200) on make.fun.
+
 One dock, one day, every fish counted. A complete fishing game in a single
 static page (`game/index.html`, no network, no build step): hold to charge
 the cast while the wind bends your landing ring, strike when the bobber
